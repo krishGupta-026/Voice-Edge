@@ -4,7 +4,7 @@ import Recorder from "./components/Recorder";
 import Dashboard from "./components/Dashboard";
 import "./styles.css";
 import Galaxy from "./components/Galaxy";
-import Shuffle from "./components/shuffle";
+import Shuffle from "./components/Shuffle";
 import "./components/Shuffle.css";
 import "./styles.css";
 
